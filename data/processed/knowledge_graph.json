@@ -1,0 +1,448 @@
+{
+  "nodes": [
+    {
+      "id": "32-11-00-001",
+      "type": "Task",
+      "title": "Inspection of Main Landing Gear Shock Strut",
+      "criticality": "High",
+      "man_hours": 2.5
+    },
+    {
+      "id": "Landing Gear",
+      "type": "System"
+    },
+    {
+      "id": "Landing Gear::Main Landing Gear",
+      "type": "Subsystem",
+      "name": "Main Landing Gear"
+    },
+    {
+      "id": "Mechanic-B",
+      "type": "Skill"
+    },
+    {
+      "id": "Inspection",
+      "type": "TaskType"
+    },
+    {
+      "id": "27-31-00-001",
+      "type": "Task",
+      "title": "Lubrication of Aileron Hinges",
+      "criticality": "Medium",
+      "man_hours": 1.5
+    },
+    {
+      "id": "Flight Controls",
+      "type": "System"
+    },
+    {
+      "id": "Flight Controls::Aileron Control",
+      "type": "Subsystem",
+      "name": "Aileron Control"
+    },
+    {
+      "id": "Mechanic-A",
+      "type": "Skill"
+    },
+    {
+      "id": "Lubrication",
+      "type": "TaskType"
+    },
+    {
+      "id": "71-00-00-001",
+      "type": "Task",
+      "title": "Engine Borescope Inspection",
+      "criticality": "Critical",
+      "man_hours": 4.0
+    },
+    {
+      "id": "Power Plant",
+      "type": "System"
+    },
+    {
+      "id": "Power Plant::Engine General",
+      "type": "Subsystem",
+      "name": "Engine General"
+    },
+    {
+      "id": "Engine-Specialist",
+      "type": "Skill"
+    },
+    {
+      "id": "24-21-00-001",
+      "type": "Task",
+      "title": "Generator Output Test",
+      "criticality": "High",
+      "man_hours": 3.0
+    },
+    {
+      "id": "Electrical Power",
+      "type": "System"
+    },
+    {
+      "id": "Electrical Power::Generator System",
+      "type": "Subsystem",
+      "name": "Generator System"
+    },
+    {
+      "id": "Avionics-Technician",
+      "type": "Skill"
+    },
+    {
+      "id": "Functional Test",
+      "type": "TaskType"
+    },
+    {
+      "id": "52-10-00-001",
+      "type": "Task",
+      "title": "Door Seal Inspection and Replacement",
+      "criticality": "Medium",
+      "man_hours": 2.0
+    },
+    {
+      "id": "Doors",
+      "type": "System"
+    },
+    {
+      "id": "Doors::Passenger Doors",
+      "type": "Subsystem",
+      "name": "Passenger Doors"
+    },
+    {
+      "id": "29-11-00-001",
+      "type": "Task",
+      "title": "Hydraulic System Pressure Test",
+      "criticality": "Critical",
+      "man_hours": 3.5
+    },
+    {
+      "id": "Hydraulic Power",
+      "type": "System"
+    },
+    {
+      "id": "Hydraulic Power::Hydraulic Reservoir",
+      "type": "Subsystem",
+      "name": "Hydraulic Reservoir"
+    },
+    {
+      "id": "34-11-00-001",
+      "type": "Task",
+      "title": "Navigation System Calibration",
+      "criticality": "High",
+      "man_hours": 2.5
+    },
+    {
+      "id": "Navigation",
+      "type": "System"
+    },
+    {
+      "id": "Navigation::Radio Navigation",
+      "type": "Subsystem",
+      "name": "Radio Navigation"
+    },
+    {
+      "id": "Calibration",
+      "type": "TaskType"
+    },
+    {
+      "id": "21-31-00-001",
+      "type": "Task",
+      "title": "Air Conditioning Filter Replacement",
+      "criticality": "Low",
+      "man_hours": 1.5
+    },
+    {
+      "id": "Air Conditioning",
+      "type": "System"
+    },
+    {
+      "id": "Air Conditioning::Temperature Control",
+      "type": "Subsystem",
+      "name": "Temperature Control"
+    },
+    {
+      "id": "Replacement",
+      "type": "TaskType"
+    },
+    {
+      "id": "32-41-00-001",
+      "type": "Task",
+      "title": "Brake System Inspection and Service",
+      "criticality": "Critical",
+      "man_hours": 4.0
+    },
+    {
+      "id": "Landing Gear::Brake System",
+      "type": "Subsystem",
+      "name": "Brake System"
+    },
+    {
+      "id": "25-21-00-001",
+      "type": "Task",
+      "title": "Passenger Seat Belt Inspection",
+      "criticality": "High",
+      "man_hours": 2.0
+    },
+    {
+      "id": "Equipment/Furnishings",
+      "type": "System"
+    },
+    {
+      "id": "Equipment/Furnishings::Passenger Seats",
+      "type": "Subsystem",
+      "name": "Passenger Seats"
+    }
+  ],
+  "edges": [
+    {
+      "source": "32-11-00-001",
+      "target": "Landing Gear",
+      "relationship": "belongs_to_system"
+    },
+    {
+      "source": "32-11-00-001",
+      "target": "Landing Gear::Main Landing Gear",
+      "relationship": "belongs_to_subsystem"
+    },
+    {
+      "source": "32-11-00-001",
+      "target": "Mechanic-B",
+      "relationship": "requires_skill"
+    },
+    {
+      "source": "32-11-00-001",
+      "target": "Inspection",
+      "relationship": "is_type"
+    },
+    {
+      "source": "Landing Gear::Main Landing Gear",
+      "target": "Landing Gear",
+      "relationship": "part_of_system"
+    },
+    {
+      "source": "27-31-00-001",
+      "target": "Flight Controls",
+      "relationship": "belongs_to_system"
+    },
+    {
+      "source": "27-31-00-001",
+      "target": "Flight Controls::Aileron Control",
+      "relationship": "belongs_to_subsystem"
+    },
+    {
+      "source": "27-31-00-001",
+      "target": "Mechanic-A",
+      "relationship": "requires_skill"
+    },
+    {
+      "source": "27-31-00-001",
+      "target": "Lubrication",
+      "relationship": "is_type"
+    },
+    {
+      "source": "Flight Controls::Aileron Control",
+      "target": "Flight Controls",
+      "relationship": "part_of_system"
+    },
+    {
+      "source": "71-00-00-001",
+      "target": "Power Plant",
+      "relationship": "belongs_to_system"
+    },
+    {
+      "source": "71-00-00-001",
+      "target": "Power Plant::Engine General",
+      "relationship": "belongs_to_subsystem"
+    },
+    {
+      "source": "71-00-00-001",
+      "target": "Engine-Specialist",
+      "relationship": "requires_skill"
+    },
+    {
+      "source": "71-00-00-001",
+      "target": "Inspection",
+      "relationship": "is_type"
+    },
+    {
+      "source": "Power Plant::Engine General",
+      "target": "Power Plant",
+      "relationship": "part_of_system"
+    },
+    {
+      "source": "24-21-00-001",
+      "target": "Electrical Power",
+      "relationship": "belongs_to_system"
+    },
+    {
+      "source": "24-21-00-001",
+      "target": "Electrical Power::Generator System",
+      "relationship": "belongs_to_subsystem"
+    },
+    {
+      "source": "24-21-00-001",
+      "target": "Avionics-Technician",
+      "relationship": "requires_skill"
+    },
+    {
+      "source": "24-21-00-001",
+      "target": "Functional Test",
+      "relationship": "is_type"
+    },
+    {
+      "source": "Electrical Power::Generator System",
+      "target": "Electrical Power",
+      "relationship": "part_of_system"
+    },
+    {
+      "source": "52-10-00-001",
+      "target": "Doors",
+      "relationship": "belongs_to_system"
+    },
+    {
+      "source": "52-10-00-001",
+      "target": "Doors::Passenger Doors",
+      "relationship": "belongs_to_subsystem"
+    },
+    {
+      "source": "52-10-00-001",
+      "target": "Mechanic-B",
+      "relationship": "requires_skill"
+    },
+    {
+      "source": "52-10-00-001",
+      "target": "Inspection",
+      "relationship": "is_type"
+    },
+    {
+      "source": "Doors::Passenger Doors",
+      "target": "Doors",
+      "relationship": "part_of_system"
+    },
+    {
+      "source": "29-11-00-001",
+      "target": "Hydraulic Power",
+      "relationship": "belongs_to_system"
+    },
+    {
+      "source": "29-11-00-001",
+      "target": "Hydraulic Power::Hydraulic Reservoir",
+      "relationship": "belongs_to_subsystem"
+    },
+    {
+      "source": "29-11-00-001",
+      "target": "Mechanic-B",
+      "relationship": "requires_skill"
+    },
+    {
+      "source": "29-11-00-001",
+      "target": "Functional Test",
+      "relationship": "is_type"
+    },
+    {
+      "source": "Hydraulic Power::Hydraulic Reservoir",
+      "target": "Hydraulic Power",
+      "relationship": "part_of_system"
+    },
+    {
+      "source": "34-11-00-001",
+      "target": "Navigation",
+      "relationship": "belongs_to_system"
+    },
+    {
+      "source": "34-11-00-001",
+      "target": "Navigation::Radio Navigation",
+      "relationship": "belongs_to_subsystem"
+    },
+    {
+      "source": "34-11-00-001",
+      "target": "Avionics-Technician",
+      "relationship": "requires_skill"
+    },
+    {
+      "source": "34-11-00-001",
+      "target": "Calibration",
+      "relationship": "is_type"
+    },
+    {
+      "source": "Navigation::Radio Navigation",
+      "target": "Navigation",
+      "relationship": "part_of_system"
+    },
+    {
+      "source": "21-31-00-001",
+      "target": "Air Conditioning",
+      "relationship": "belongs_to_system"
+    },
+    {
+      "source": "21-31-00-001",
+      "target": "Air Conditioning::Temperature Control",
+      "relationship": "belongs_to_subsystem"
+    },
+    {
+      "source": "21-31-00-001",
+      "target": "Mechanic-A",
+      "relationship": "requires_skill"
+    },
+    {
+      "source": "21-31-00-001",
+      "target": "Replacement",
+      "relationship": "is_type"
+    },
+    {
+      "source": "Air Conditioning::Temperature Control",
+      "target": "Air Conditioning",
+      "relationship": "part_of_system"
+    },
+    {
+      "source": "32-41-00-001",
+      "target": "Landing Gear",
+      "relationship": "belongs_to_system"
+    },
+    {
+      "source": "32-41-00-001",
+      "target": "Landing Gear::Brake System",
+      "relationship": "belongs_to_subsystem"
+    },
+    {
+      "source": "32-41-00-001",
+      "target": "Mechanic-B",
+      "relationship": "requires_skill"
+    },
+    {
+      "source": "32-41-00-001",
+      "target": "Inspection",
+      "relationship": "is_type"
+    },
+    {
+      "source": "Landing Gear::Brake System",
+      "target": "Landing Gear",
+      "relationship": "part_of_system"
+    },
+    {
+      "source": "25-21-00-001",
+      "target": "Equipment/Furnishings",
+      "relationship": "belongs_to_system"
+    },
+    {
+      "source": "25-21-00-001",
+      "target": "Equipment/Furnishings::Passenger Seats",
+      "relationship": "belongs_to_subsystem"
+    },
+    {
+      "source": "25-21-00-001",
+      "target": "Mechanic-A",
+      "relationship": "requires_skill"
+    },
+    {
+      "source": "25-21-00-001",
+      "target": "Inspection",
+      "relationship": "is_type"
+    },
+    {
+      "source": "Equipment/Furnishings::Passenger Seats",
+      "target": "Equipment/Furnishings",
+      "relationship": "part_of_system"
+    }
+  ]
+}

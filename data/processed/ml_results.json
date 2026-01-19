@@ -1,0 +1,67 @@
+{
+  "criticality_model": {
+    "accuracy": 0.0,
+    "feature_importance": {
+      "description_length": 0.196,
+      "system_encoded": 0.19,
+      "complexity_score": 0.165,
+      "estimated_man_hours": 0.16,
+      "annual_frequency": 0.12
+    },
+    "train_samples": 7,
+    "test_samples": 3
+  },
+  "manhour_model": {
+    "mse": 0.486,
+    "r2_score": 0.584,
+    "feature_importance": {
+      "complexity_score": 0.403,
+      "description_length": 0.144,
+      "tool_count": 0.137,
+      "criticality_score": 0.123,
+      "system_encoded": 0.106
+    },
+    "train_samples": 7,
+    "test_samples": 3
+  },
+  "maintenance_patterns": {
+    "high_frequency_critical": 5,
+    "resource_intensive": 4,
+    "simple_routine": 3,
+    "complex_specialized": 1
+  },
+  "recommendations": [
+    {
+      "type": "Priority Focus",
+      "description": "Focus on 4 high-priority tasks",
+      "impact": "Reduces safety risks and operational disruptions",
+      "tasks": [
+        "32-11-00-001",
+        "71-00-00-001",
+        "29-11-00-001",
+        "32-41-00-001"
+      ]
+    },
+    {
+      "type": "Resource Optimization",
+      "description": "Top 3 resource-intensive tasks consume 63.5 man-hours annually",
+      "impact": "Optimize scheduling and staffing for these tasks",
+      "tasks": [
+        "32-41-00-001",
+        "29-11-00-001",
+        "71-00-00-001"
+      ]
+    },
+    {
+      "type": "Automation Opportunity",
+      "description": "4 simple, frequent tasks are candidates for automation",
+      "impact": "Potential 30-40% efficiency gain through automation",
+      "tasks": [
+        "32-11-00-001",
+        "27-31-00-001",
+        "29-11-00-001",
+        "25-21-00-001"
+      ]
+    }
+  ]
+}

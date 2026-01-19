@@ -1,0 +1,40 @@
+{
+  "top_action_verbs": {
+    "inspect": 7,
+    "check": 5,
+    "verify": 4,
+    "replace": 4,
+    "test": 3,
+    "ensure": 2,
+    "perform": 2,
+    "apply": 1,
+    "document": 1,
+    "compare": 1
+  },
+  "top_components": {
+    "pressure": 3,
+    "system": 3,
+    "hydraulic": 2,
+    "fluid": 2,
+    "strut": 1,
+    "gear": 1,
+    "hinge": 1,
+    "pin": 1,
+    "blade": 1,
+    "compressor": 1
+  },
+  "safety_keyword_distribution": {
+    "damage": 6,
+    "wear": 5,
+    "leak": 2,
+    "safety": 2,
+    "critical": 2,
+    "corrosion": 1,
+    "fod": 1,
+    "deterioration": 1,
+    "defect": 1
+  },
+  "tasks_with_safety_keywords": 7,
+  "avg_text_complexity": 3.68,
+  "tasks_requiring_measurements": 0
+}

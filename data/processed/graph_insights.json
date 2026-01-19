@@ -1,0 +1,106 @@
+{
+  "graph_structure": {
+    "total_nodes": 38,
+    "total_edges": 50,
+    "node_type_distribution": {
+      "Task": 10,
+      "System": 9,
+      "Subsystem": 10,
+      "Skill": 4,
+      "TaskType": 5
+    },
+    "top_central_nodes": [
+      {
+        "node": "Inspection",
+        "centrality": 0.135
+      },
+      {
+        "node": "32-11-00-001",
+        "centrality": 0.108
+      },
+      {
+        "node": "Landing Gear",
+        "centrality": 0.108
+      },
+      {
+        "node": "Mechanic-B",
+        "centrality": 0.108
+      },
+      {
+        "node": "27-31-00-001",
+        "centrality": 0.108
+      }
+    ],
+    "top_referenced_entities": [
+      {
+        "entity": "Inspection",
+        "references": 5
+      },
+      {
+        "entity": "Landing Gear",
+        "references": 4
+      },
+      {
+        "entity": "Mechanic-B",
+        "references": 4
+      },
+      {
+        "entity": "Mechanic-A",
+        "references": 3
+      },
+      {
+        "entity": "Flight Controls",
+        "references": 2
+      }
+    ]
+  },
+  "critical_paths": {
+    "Landing Gear": {
+      "critical_tasks": 2,
+      "total_tasks": 4,
+      "total_man_hours": 6.5
+    },
+    "Power Plant": {
+      "critical_tasks": 1,
+      "total_tasks": 2,
+      "total_man_hours": 4.0
+    },
+    "Electrical Power": {
+      "critical_tasks": 1,
+      "total_tasks": 2,
+      "total_man_hours": 3.0
+    },
+    "Hydraulic Power": {
+      "critical_tasks": 1,
+      "total_tasks": 2,
+      "total_man_hours": 3.5
+    },
+    "Navigation": {
+      "critical_tasks": 1,
+      "total_tasks": 2,
+      "total_man_hours": 2.5
+    }
+  },
+  "skill_dependencies": {
+    "Mechanic-B": {
+      "task_count": 4,
+      "total_man_hours": 12.0,
+      "avg_man_hours_per_task": 3.0
+    },
+    "Avionics-Technician": {
+      "task_count": 2,
+      "total_man_hours": 5.5,
+      "avg_man_hours_per_task": 2.75
+    },
+    "Mechanic-A": {
+      "task_count": 3,
+      "total_man_hours": 5.0,
+      "avg_man_hours_per_task": 1.67
+    },
+    "Engine-Specialist": {
+      "task_count": 1,
+      "total_man_hours": 4.0,
+      "avg_man_hours_per_task": 4.0
+    }
+  }
+}
